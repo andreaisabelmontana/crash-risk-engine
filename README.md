@@ -64,4 +64,4 @@ The 11 tests compare the engine with exact answers: the Student-t distribution f
 
 ---
 
-Inspired by [gpu-montecarlo-risk](https://github.com/javidsegura/gpu-montecarlo-risk) by javidsegura and team.
+Inspired by gpu-montecarlo-risk by javidsegura and team.
