@@ -1,0 +1,186 @@
+{
+  "train_days": 3773,
+  "test_days": 2975,
+  "test_end": "2026-10-30",
+  "industries": 17,
+  "degrees_of_freedom": 3.7692800502204777,
+  "events": [
+    {
+      "at_least": 9,
+      "fall": 0.02,
+      "train_days": 179,
+      "test_days": 101,
+      "test_rate": 0.03394957983193277,
+      "test_ci95": [
+        0.023809523809523808,
+        0.04560697518443997
+      ],
+      "normal": {
+        "probability": 0.058909273033390046,
+        "std_error": 5.932752770914772e-05,
+        "hits": 1314613,
+        "seconds": 0.307,
+        "expected_test_days": 175.25508727433538
+      },
+      "student_t": {
+        "probability": 0.04801676716876994,
+        "std_error": 4.9233645901647984e-05,
+        "hits": 1323456,
+        "seconds": 0.377,
+        "expected_test_days": 142.84988232709057
+      }
+    },
+    {
+      "at_least": 9,
+      "fall": 0.03,
+      "train_days": 63,
+      "test_days": 36,
+      "test_rate": 0.012100840336134453,
+      "test_ci95": [
+        0.006036217303822937,
+        0.02012072434607646
+      ],
+      "normal": {
+        "probability": 0.010524771833299487,
+        "std_error": 1.2907112749646186e-05,
+        "hits": 1238511,
+        "seconds": 0.307,
+        "expected_test_days": 31.311196204065975
+      },
+      "student_t": {
+        "probability": 0.016816006155926655,
+        "std_error": 1.917149806676679e-05,
+        "hits": 1292790,
+        "seconds": 0.371,
+        "expected_test_days": 50.027618313881796
+      }
+    },
+    {
+      "at_least": 9,
+      "fall": 0.04,
+      "train_days": 27,
+      "test_days": 15,
+      "test_rate": 0.005042016806722689,
+      "test_ci95": [
+        0.0013413816230717639,
+        0.010731052984574111
+      ],
+      "normal": {
+        "probability": 0.0011969356946416158,
+        "std_error": 1.7422040608951806e-06,
+        "hits": 1180506,
+        "seconds": 0.337,
+        "expected_test_days": 3.560883691558807
+      },
+      "student_t": {
+        "probability": 0.007018695887245372,
+        "std_error": 8.334878393522244e-06,
+        "hits": 1280844,
+        "seconds": 0.407,
+        "expected_test_days": 20.88062026455498
+      }
+    },
+    {
+      "at_least": 9,
+      "fall": 0.05,
+      "train_days": 17,
+      "test_days": 8,
+      "test_rate": 0.002689075630252101,
+      "test_ci95": [
+        0.0,
+        0.00670690811535882
+      ],
+      "normal": {
+        "probability": 8.48770120083277e-05,
+        "std_error": 1.44839618359336e-07,
+        "hits": 1135543,
+        "seconds": 0.346,
+        "expected_test_days": 0.25250911072477494
+      },
+      "student_t": {
+        "probability": 0.0033792665241101872,
+        "std_error": 4.120343792821133e-06,
+        "hits": 1273272,
+        "seconds": 0.402,
+        "expected_test_days": 10.053317909227808
+      }
+    },
+    {
+      "at_least": 15,
+      "fall": 0.05,
+      "train_days": 4,
+      "test_days": 3,
+      "test_rate": 0.0010084033613445378,
+      "test_ci95": [
+        0.0,
+        0.00335345405767941
+      ],
+      "normal": {
+        "probability": 2.069300664365408e-07,
+        "std_error": 7.397208775430741e-10,
+        "hits": 887898,
+        "seconds": 0.408,
+        "expected_test_days": 0.0006156169476487089
+      },
+      "student_t": {
+        "probability": 0.0005566913471041592,
+        "std_error": 8.688958646084577e-07,
+        "hits": 1189672,
+        "seconds": 0.432,
+        "expected_test_days": 1.6561567576348737
+      }
+    }
+  ],
+  "rare_event": {
+    "at_least": 15,
+    "fall": 0.05,
+    "plain": {
+      "probability": 0.0005672,
+      "std_error": 7.52913235936143e-06,
+      "hits": 5672,
+      "seconds": 1.454
+    },
+    "importance": {
+      "probability": 0.0005566448354043909,
+      "std_error": 3.8239211806314427e-07,
+      "hits": 5952497,
+      "seconds": 1.802
+    },
+    "same_trials_variance_ratio": 387.6787531419612
+  },
+  "speed": {
+    "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "runs": [
+      {
+        "threads": 1,
+        "seconds": 14.117,
+        "speedup": 1.0,
+        "million_trials_per_second": 0.7083658000991712
+      },
+      {
+        "threads": 2,
+        "seconds": 7.314,
+        "speedup": 1.9301339896089693,
+        "million_trials_per_second": 1.3672409078479628
+      },
+      {
+        "threads": 4,
+        "seconds": 4.167,
+        "speedup": 3.387808975281978,
+        "million_trials_per_second": 2.3998080153587713
+      },
+      {
+        "threads": 8,
+        "seconds": 2.351,
+        "speedup": 6.00467886005955,
+        "million_trials_per_second": 4.253509145044662
+      },
+      {
+        "threads": 16,
+        "seconds": 1.682,
+        "speedup": 8.392984542211654,
+        "million_trials_per_second": 5.945303210463734
+      }
+    ]
+  }
+}
